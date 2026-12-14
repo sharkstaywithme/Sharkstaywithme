@@ -14,13 +14,15 @@ Lately I've been getting into web stuff and learning as I go.
 - 🌱 Always learning something new
 - 🍵 Powered by green tea
 
-### 🛠 Tech Stack
+### Tech Stack
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,git,github,vscode&theme=dark" />
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=html,css,js,python,git,github,vscode&theme=dark" />
+  </a>
 </p>
 
 ### 📊 GitHub Stats
 <p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=sharkstaywithme&show_icons=true&hide_border=true&bg_color=0a1822&title_color=00ebff&icon_color=ff28d2&text_color=ffffff" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=sharkstaywithme&show_icons=true&hide_border=true&hide_rank=true&bg_color=0a1822&title_color=00ebff&icon_color=ff28d2&text_color=ffffff" />
   <img height="160" src="https://streak-stats.demolab.com?user=sharkstaywithme&hide_border=true&background=0a1822&ring=ff28d2&fire=00ebff&currStreakLabel=00ebff&sideNums=ffffff&sideLabels=ffffff&dates=aaaaaa&currStreakNum=ffffff" />
 </p>
