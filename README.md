@@ -1,7 +1,7 @@
 <h1 align="center">>_ SHARK</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&duration=3000&pause=800&color=00EBFF&center=true&vCenter=true&width=500&lines=Hello+World!+I'm+Shark+%F0%9F%A6%88;Developer+from+Thailand;Always+learning+something+new" />
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&duration=3000&pause=800&color=00EBFF&center=true&vCenter=true&width=500&lines=Hello+World!+I'm+Shark+%F0%9F%A6%88;Always+learning+something+new" />
 </p>
 
 ### 🦈 About me
